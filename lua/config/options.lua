@@ -4,3 +4,15 @@
 --
 vim.opt.winbar = "%=%m %f"
 vim.g.vimtex_view_method = "zathura"
+
+-- vim.g.rustaceanvim = {
+--   server = {
+--     settings = {
+--       ["rust-analyzer"] = {
+--         check = {
+--           command = "check",
+--         },
+--       },
+--     },
+--   },
+-- }
