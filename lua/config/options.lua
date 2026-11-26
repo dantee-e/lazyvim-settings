@@ -4,6 +4,7 @@
 --
 vim.opt.winbar = "%=%m %f"
 vim.g.vimtex_view_method = "zathura"
+vim.g.autoformat = false
 
 -- vim.g.rustaceanvim = {
 --   server = {
